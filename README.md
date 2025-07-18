@@ -27,5 +27,4 @@
 
 <p align="left">
 <a href="https://linkedin.com/in/jean-noël-richert" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin link" height="30" width="40" /></a>
-<a href="https://www.codingame.com/profile/dc7aac326ff62f8941b6c0064e5964d65785085" target="_blank"> <img align="center" src="https://upload.wikimedia.org/wikipedia/fr/1/14/CodinGame_Logo.svg" alt="condingame link" height="30" /> </a>
 </p>
