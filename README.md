@@ -1,13 +1,6 @@
 # Hi 👋, I'm Jean-Noël
 ### Junior Web Developer from France
 
-
-## About me
-
-- 🌱 I’m currently learning **Symfony, React**
-- 🤝 I'm available for a work-study program for the CDA qualification.(Concepteur développeur d’applications)) [More informations...](https://www.banque.di.afpa.fr/EspaceEmployeursCandidatsActeurs/EGPResultat.aspx?ct=01281m04&cd=&cr=&type=t)
-
-
 ## Languages and Tools
 
 ###### FRONT-END 
