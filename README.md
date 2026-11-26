@@ -16,7 +16,7 @@ I maintain and build features for a multi-site tourism marketplace and a SaaS bo
 <p align="left"><img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,typescript,react,nextjs,tailwindcss&theme=dark" alt="Front-end" /></p>
 
 ###### BACK-END & DATA
-<p align="left"><img src="https://go-skill-icons.vercel.app/api/icons?i=php,symfony,nodejs,prisma,mysql,postgresql,stripe&theme=dark" alt="Back-end" /> <img src="icons/meilisearch.svg" width="48" height="48" alt="Meilisearch" title="Meilisearch" /></p>
+<p align="left"><img src="https://go-skill-icons.vercel.app/api/icons?i=php,symfony,nodejs,prisma,mysql,postgresql,stripe&theme=dark" alt="Back-end" /> <img src="/meilisearch.svg" width="48" height="48" alt="Meilisearch" title="Meilisearch" /></p>
 
 ###### AI
 <p align="left"><img src="https://go-skill-icons.vercel.app/api/icons?i=claudecode,claude,chatgpt&theme=dark" alt="Claude Code, Claude, OpenAI" /></p>
