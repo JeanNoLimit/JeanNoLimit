@@ -1,30 +1,33 @@
 # Hi 👋, I'm Jean-Noël
-### Junior Web Developer from France
+### Full Stack Web Developer @ [Bonjour.fun](https://bonjour.fun) · Strasbourg, France
 
-## Languages and Tools
+I maintain and build features for a multi-site tourism marketplace and a SaaS booking platform used in production.
 
-###### FRONT-END 
-![HTML5](	https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](	https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](	https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white) ![tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-###### BACK-END
-![Php](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![MySql](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=Symfony&logoColor=white)
-###### TOOLS
-![VSCode](	https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![GIT](	https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Laragon](https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=Laragon&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Trello](	https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
-###### OS
-![Linux](	https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) 
+- 🔎 Integrated **Meilisearch** as the marketplace search engine
+- ⚛️ Migrated the product catalogue from Twig to **React**
+- 🤖 Built an AI shopping assistant (**RAG**: Meilisearch + OpenAI)
+- 🧩 Built embeddable booking widgets for providers (**Next.js**)
+- 🔌 Maintain API connectors with partner booking platforms
+- 🛠️ AI-assisted development every day with **Claude Code**
 
+## Tech Stack
+
+###### FRONT-END
+<p align="left"><img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,typescript,react,nextjs,tailwindcss&theme=dark" alt="Front-end" /></p>
+
+###### BACK-END & DATA
+<p align="left"><img src="https://go-skill-icons.vercel.app/api/icons?i=php,symfony,nodejs,prisma,mysql,postgresql,stripe&theme=dark" alt="Back-end" /> <img src="icons/meilisearch.svg" width="48" height="48" alt="Meilisearch" title="Meilisearch" /></p>
+
+###### AI
+<p align="left"><img src="https://go-skill-icons.vercel.app/api/icons?i=claudecode,claude,chatgpt&theme=dark" alt="Claude Code, Claude, OpenAI" /></p>
+
+###### DEVOPS & TOOLS
+<p align="left"><img src="https://go-skill-icons.vercel.app/api/icons?i=docker,githubactions,git,github,nginx,linux,vscode,figma&theme=dark" alt="DevOps and tools" /></p>
 
 ## Top Languages
 
-<p align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=jeannolimit&show_icons=true&theme=dark&locale=en&layout=compact" alt="jeannolimit" /></p>
-
+<p align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=jeannolimit&show_icons=true&theme=dark&locale=en&layout=compact" alt="Top languages" /></p>
 
 ## Connect with me
 
-<p align="left">
-<a href="https://linkedin.com/in/jean-noël-richert" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin link" height="30" width="40" /></a>
-</p>
+<p align="left"><a href="https://www.linkedin.com/in/jean-no%C3%ABl-richert/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin&theme=dark" alt="LinkedIn" /></a></p>
